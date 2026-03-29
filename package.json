@@ -1,0 +1,46 @@
+{
+  "name": "batchloader",
+  "version": "1.0.0",
+  "description": "Request batching, dedup and caching (DataLoader-class) plus a FIFO concurrency limiter. Fully typed, tested.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Saidmashhud Habibzoda",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "batching",
+    "dataloader",
+    "typescript",
+    "nodejs",
+    "concurrency",
+    "caching"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ioredis": "^5.11.0"
+  }
+}
